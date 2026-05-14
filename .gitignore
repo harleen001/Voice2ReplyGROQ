@@ -1,0 +1,17 @@
+# Credentials
+.env
+
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# OS stuff
+.DS_Store
+Thumbs.db
+
+# Audio temp files (if they fail to delete)
+*.wav
